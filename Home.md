@@ -10,7 +10,7 @@
 
 ![](https://github.com/elfive/homebridge-petkit-feeder-mini/blob/wiki/Quantumult%20X/4.JPG)
 
-4. Goto detail page, you will find petkit http debug records, find the one request url ends with "discovery/device_roster".
+4. Goto records page, you will find petkit http debug records, find the one request url ends with "discovery/device_roster".
 
     _note: if you're unable to find this request, please make sure your Petkit App is not running in background and start from step 1 again._
 
