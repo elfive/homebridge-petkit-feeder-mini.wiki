@@ -22,6 +22,6 @@
 
 ![](https://github.com/elfive/homebridge-petkit-feeder-mini/blob/wiki/Quantumult%20X/6.JPG)
 
-6. Scroll down, click JSON Viewer, you'll able to retrive all the device information of your device, include deviceId.
+6. Scroll down, click JSON Viewer, you'll able to retrieve all the device information of your device, include deviceId and deviceType.
     - deviceID locate at: result->devices->data->id, which should be a 6-digits number.
     - deviceType locate at: result->devices->data->type, for Petkit feeder mini, it's `FeederMini`.
