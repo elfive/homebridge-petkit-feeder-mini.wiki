@@ -1,4 +1,3 @@
-## Capture with Quantumlt X
 1. Goto Quantumult X settings page, turn on HTTP Debug function, make sure Quantumult X runs in background.
 
 <p align="center">
