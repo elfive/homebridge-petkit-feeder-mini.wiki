@@ -38,9 +38,8 @@
 
 6. Goto Sequence page, you will find petkit http request and response records, find the one request url ends with "discovery/device_roster".
 
-    _note: if you're unable to find this request, please make sure your Petkit App is not running in background and start from step 3 again._
-    
-    _      when tried several times, and still cannot find this request, please goto [[issues|https://github.com/elfive/homebridge-petkit-feeder-mini/issues]] to find solutions or submit an [[issues|https://github.com/elfive/homebridge-petkit-feeder-mini/issues/new/choose]]._
+    _note: if you're unable to find this request, please make sure your Petkit App is not running in background and start from step 1 again.
+    when tried several times, and still cannot find this request, please goto [[issues|https://github.com/elfive/homebridge-petkit-feeder-mini/issues]] to find solutions or submit an [[issues|https://github.com/elfive/homebridge-petkit-feeder-mini/issues/new/choose]]._
 
 7. In the http request Contents->Headers page, you will find your own X-Session value and other request headers.
 
