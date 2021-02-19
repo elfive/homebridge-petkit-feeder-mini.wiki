@@ -14,7 +14,7 @@
 4. Goto records page, you will find petkit http debug records, find the one request url ends with "discovery/device_roster".
 
     _note: if you're unable to find this request, please make sure your Petkit App is not running in background and start from step 1 again.
-    when tried several times, and still cannot find this request, please goto [[issues|https://github.com/elfive/homebridge-petkit-feeder-mini/issues]] to find solutions or submit an [[issues|https://github.com/elfive/homebridge-petkit-feeder-mini/issues/new/choose]]._
+    when tried several times, and still cannot find this request, please goto [[issues|https://github.com/elfive/homebridge-petkit-feeder-mini/issues]] to find solutions or [[submit an issue|https://github.com/elfive/homebridge-petkit-feeder-mini/issues/new/choose]]._
 
 <p align="center">
   <img width="460" src="images/Quantumult%20X/5.jpg">
