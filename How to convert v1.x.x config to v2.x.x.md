@@ -55,7 +55,7 @@ And if you are unable to do so, you can find all the changes below, which may he
 ### Here is a full example of v2.x.x config
 
 ```json
-"platform": [
+"platforms": [
     {
         "log_level": 2,         // moved out from device config in v2.x.x.
         "devices": [            // new in v2.x.x
