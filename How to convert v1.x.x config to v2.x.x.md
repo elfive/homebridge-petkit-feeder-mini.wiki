@@ -63,7 +63,7 @@ And if you are unable to do so, you can find all the changes below, which may he
                 "headers": [
                     {
                         "key": "X-Session",
-                        "value": "a9b3cde11db74b23bf7649fbac0db526XskdkHA4AOmFe9JU0slG"
+                        "value": "xxxxxx"
                     }
                 ],
                 "location": "cn",
