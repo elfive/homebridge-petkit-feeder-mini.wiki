@@ -8,7 +8,7 @@
 
 - Q: Did this plugin support Petkit Feeder Element or other type of Petkit Feeder device?
   
-  A: This plugin will add support for Petkit Feeder Element in version 2.x.x
+  A: This plugin added support for Petkit Feeder Element in version 2.x.x
 
 - [[How to convert V1.x.x config to V2.x.x|How to convert v1.x.x config to v2.x.x]]
 
