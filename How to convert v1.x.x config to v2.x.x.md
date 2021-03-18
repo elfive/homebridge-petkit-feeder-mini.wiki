@@ -35,7 +35,7 @@ And if you are unable to do so, you can find all the changes below, which may he
         "sn": "PetkitFeederMini",
         "firmware": "1.0.0",                    // deprecated in v2.x.x
         "manufacturer": "Petkit",               // deprecated in v2.x.x
-        "model": "Petkit feeder mini",          // deprecated in v2.x.x
+        "model": "Petkit feeder mini",          // change in v2.x.x, "FeederMini" for Petkit Feeder Mini, "Feeder" for Petkit Feeder Element, 
         "enable_polling": true,
         "polling_interval": 60,
         "enable_desiccant": false,
@@ -67,6 +67,7 @@ And if you are unable to do so, you can find all the changes below, which may he
                     }
                 ],
                 "location": "cn",
+                "model": "FeederMini",              // change in v2.x.x, "FeederMini" for Petkit Feeder Mini, "Feeder" for Petkit Feeder Element, 
                 "enable_http_retry": false,         // added in v2.x.x
                 "http_retry_count": 3,              // added in v2.x.x
                 "DropMeal_name": "DropMeal",
