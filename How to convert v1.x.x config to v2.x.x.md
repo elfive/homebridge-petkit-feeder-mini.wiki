@@ -3,9 +3,10 @@
 Because of some reason, this plugin migrate to v2.x.x as a platform plugin,
 and for simplicity reason the configure of config.json also have some changes:
 
-1. removed keys: name, autoDeviceInfo, firmware, manufacturer, model
+1. removed keys: name, autoDeviceInfo, firmware, manufacturer.
 2. move log_level out of device config and become a global config.
-3. add devices, enable_http_retry, http_retry_count
+3. add devices, enable_http_retry, http_retry_count.
+4. changed keys: model.
 
 We recomand you use config setting UI to modify your config for the first time.
 
