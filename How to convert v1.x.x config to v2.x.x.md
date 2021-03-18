@@ -58,7 +58,7 @@ And if you are unable to do so, you can find all the changes below, which may he
 ```json
 "platforms": [
     {
-        "log_level": 2,         // moved out from device config in v2.x.x.
+        "log_level": 2,         // new in v2.x.x, 1:debug, 2:info, 3:warn, 4:error, 9:none
         "devices": [            // new in v2.x.x
             {
                 "headers": [
